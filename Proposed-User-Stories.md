@@ -1,5 +1,4 @@
-Proposed User Stories
-_As a user, I should be able to…_
+### _"As a user, I should be able to…"_
 
 #### Search:
 * Search for other users’ profiles.
